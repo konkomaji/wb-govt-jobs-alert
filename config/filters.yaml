@@ -1,0 +1,18 @@
+profile:
+  age: 0
+  category: "UR"
+  education: "graduation"
+  expertise:
+    - "General Administration"
+  district: ""
+  block: ""
+  sectors:
+    - board
+    - district
+    - psu
+    - department
+    - university
+    - panchayat
+  apply_mode: "both"
+  min_match_score: 60
+  alert_channel: "telegram"

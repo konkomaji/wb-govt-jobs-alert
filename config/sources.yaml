@@ -1,0 +1,521 @@
+sources:
+
+  # ── BOARDS ────────────────────────────────────────────────────────────────
+  - id: wbpsc
+    name: WBPSC
+    url: https://psc.wb.gov.in/notification_announcement.jsp
+    scraper: playwright
+    layer: board
+    district: null
+    interval_hours: 6
+    notice_selector: null
+    active: true
+    priority: 1
+    is_nic_legacy: false
+
+  - id: mscwb
+    name: MSCWB
+    url: https://mscwb.org/home/emp_notice
+    scraper: httpx
+    layer: board
+    district: null
+    interval_hours: 6
+    notice_selector: null
+    active: true
+    priority: 1
+    is_nic_legacy: false
+
+  - id: wbprms
+    name: WBPRMS
+    url: https://wbprms.in/notice/notice
+    scraper: httpx
+    layer: panchayat
+    district: null
+    interval_hours: 6
+    notice_selector: null
+    active: true
+    priority: 1
+    is_nic_legacy: false
+
+  # ── DEPARTMENTS ───────────────────────────────────────────────────────────
+  - id: food_wb
+    name: Food & Supplies Dept
+    url: https://food.wb.gov.in/food/Recruitment.aspx
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: irrigation_wb
+    name: Irrigation & Waterways
+    url: https://wbiwd.gov.in/index.php/applications/notifications/all
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: forest_wb
+    name: WB Forest Department
+    url: https://www.westbengalforest.gov.in/recruitment.php
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: fisheries_wb
+    name: Fisheries Department
+    url: https://wbfisheries.wb.gov.in/official/index.php
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: ard_wb
+    name: Animal Resources Dev
+    url: https://ard.wb.gov.in/
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: labour_wb
+    name: Labour Department
+    url: https://wblabour.gov.in/notice
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: excise_wb
+    name: Excise Directorate
+    url: https://excise.wb.gov.in/Commonuser/Portal_New_Recruitment.aspx
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: cooperation_wb
+    name: Co-operation Department
+    url: https://cooperation.wb.gov.in/
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: par_wb
+    name: P&AR Dept (Secretariat)
+    url: https://par.wb.gov.in/oth.php
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbeit
+    name: IT & Electronics Dept
+    url: https://itewb.gov.in/
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: yss_wb
+    name: Youth Services & Sports
+    url: https://sportsandyouth.wb.gov.in/
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: consumer_wb
+    name: Consumer Affairs Dept
+    url: https://wbconsumers.gov.in/
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: sundarban_wb
+    name: Sundarban Dev Board
+    url: https://www.sundarbanaffairswb.in/home/notice
+    scraper: httpx
+    layer: department
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  # ── PSUs ──────────────────────────────────────────────────────────────────
+  - id: wbsedcl
+    name: WBSEDCL
+    url: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html
+    scraper: playwright
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbpdcl
+    name: WBPDCL
+    url: https://www.wbpdcl.co.in/careers
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbsetcl
+    name: WBSETCL
+    url: https://www.wbsetcl.in/career.php
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbhidco
+    name: WBHIDCO
+    url: https://www.wbhidcoltd.com/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbidc
+    name: WBIDC
+    url: https://www.wbidc.com/home/recruitment
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbiidc
+    name: WBIIDC
+    url: https://wbiidc.wb.gov.in/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: kmda
+    name: KMDA
+    url: https://kmda.wb.gov.in/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbtc
+    name: WBTC
+    url: https://wbtc.co.in/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: cstc
+    name: CTC (Calcutta Tramways)
+    url: https://www.calcuttatramways.com/career/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: webel
+    name: WEBEL
+    url: https://webel.in/career
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbfc
+    name: WBFC
+    url: https://wbfconline.org/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbmdfc
+    name: WBMDFC
+    url: https://www.wbmdfc.org/recruitment/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbtdcl
+    name: WBTDCL (Tourism)
+    url: https://wbtdcl.wbtourismgov.in/home
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbmsc_corp
+    name: WBMSCL (Medical Services Corp)
+    url: https://www.wbmsc.gov.in/recruitment-notice.php
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbcadc
+    name: WBCADC
+    url: https://wbcadc.com/order-notification/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbhb
+    name: WB Housing Board
+    url: https://wbhousingboard.in/
+    scraper: httpx
+    layer: psu
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  # ── UNIVERSITIES ──────────────────────────────────────────────────────────
+  - id: caluniv
+    name: Calcutta University
+    url: https://www.caluniv.ac.in/news/news.html
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: jaduniv
+    name: Jadavpur University
+    url: https://jaduniv.edu.in/recruit.php
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: makaut
+    name: MAKAUT
+    url: https://makautwb.ac.in/page.php?id=211
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: vidyasagar
+    name: Vidyasagar University
+    url: https://vidyasagar.ac.in/notice/recruitment/
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: kalyani_univ
+    name: University of Kalyani
+    url: https://klyuniv.ac.in/recruitment
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: ubkv
+    name: UBKV Pundibari
+    url: https://www.ubkv.ac.in/recruitment/
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: wbsu
+    name: WB State University
+    url: https://wbsu.ac.in/recruitment/
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: presiuniv
+    name: Presidency University
+    url: https://www.presiuniv.ac.in/web/advertisement.php
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: iiests
+    name: IIEST Shibpur
+    url: https://www.iiests.ac.in/IIEST/Notices/?type=Employment
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: cnci
+    name: CNCI Kolkata
+    url: https://cnci.ac.in/career
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false
+
+  - id: aiimsk
+    name: AIIMS Kalyani
+    url: https://aiimskalyani.edu.in/recruitment
+    scraper: httpx
+    layer: university
+    district: null
+    interval_hours: 24
+    notice_selector: null
+    active: true
+    priority: 3
+    is_nic_legacy: false

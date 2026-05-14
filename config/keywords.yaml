@@ -1,0 +1,75 @@
+contractual_signals:
+  hard_exclude:
+    - "consolidated pay"
+    - "purely contractual"
+    - "purely temporary"
+    - "on contract basis"
+    - "fixed term"
+    - "project based"
+    - "ad-hoc basis"
+    - "engagement of"
+    - "daily wage"
+    - "work charge"
+    - "muster roll"
+    - "casual basis"
+    - "honorarium"
+    - "stipend"
+  soft_flag:
+    - "deputation"
+    - "officiating"
+    - "temporary but likely"
+
+permanent_signals:
+  - "regular establishment"
+  - "substantive post"
+  - "pay level"
+  - "pay band"
+  - "grade pay"
+
+education_hierarchy:
+  class_viii: 1
+  madhyamik: 2
+  hs_class_xii: 3
+  iti: 3
+  diploma: 4
+  graduation: 5
+  b_tech: 6
+  b_sc_agri: 5
+  masters: 7
+  m_tech: 8
+  llb: 6
+  mba: 7
+  mca: 7
+  phd: 9
+
+education_keywords:
+  class_viii:    ["class viii", "class 8", "viii pass", "8th pass"]
+  madhyamik:     ["madhyamik", "class x", "class 10", "sslc", "10th pass", "secondary"]
+  hs_class_xii:  ["higher secondary", "hs pass", "class xii", "class 12", "12th pass", "10+2", "h.s."]
+  iti:           ["iti", "industrial training", "vocational"]
+  diploma:       ["diploma", "polytechnic"]
+  graduation:    ["graduation", "graduate", "bachelor", "b.a.", "b.sc", "b.com", "b.ca", "degree"]
+  b_tech:        ["b.tech", "b.e.", "be ", "engineering degree", "b.arch"]
+  b_sc_agri:     ["b.sc agriculture", "b.sc. agri", "agriculture graduate"]
+  masters:       ["master", "m.a.", "m.sc", "m.com", "post graduate", "postgraduate", "pg degree"]
+  m_tech:        ["m.tech", "m.e.", "me "]
+  llb:           ["llb", "law degree", "b.l.", "legal degree"]
+  mba:           ["mba", "master of business"]
+  mca:           ["mca", "master of computer"]
+  phd:           ["ph.d", "phd", "doctorate"]
+
+post_type_keywords:
+  technical:    ["engineer", " ae ", " je ", " sae ", "draughtsman", "surveyor", "technician", "operator"]
+  clerical:     ["clerk", "ldc", "udc", "typist", "stenographer", "steno", "data entry", "deo"]
+  supervisory:  ["inspector", "supervisor", "officer", "manager", "superintendent"]
+  field:        ["guard", "peon", "sweeper", "driver", "helper", "chowkidar", "watchman", "attendant"]
+
+teaching_keywords:
+  - "professor"
+  - "associate professor"
+  - "assistant professor"
+  - "lecturer"
+  - "reader"
+  - "faculty"
+  - "visiting faculty"
+  - "guest lecturer"

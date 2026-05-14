@@ -1,0 +1,184 @@
+districts:
+  - id: dist_kolkata
+    name: Kolkata
+    domain: kolkata.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_n24pgs
+    name: North 24 Parganas
+    domain: north24parganas.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_s24pgs
+    name: South 24 Parganas
+    domain: s24pgs.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_howrah
+    name: Howrah
+    domain: howrah.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_hooghly
+    name: Hooghly
+    domain: hooghly.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_purbabarddhaman
+    name: Purba Bardhaman
+    domain: purbabardhaman.nic.in
+    is_nic_legacy: true
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_paschimbarddhaman
+    name: Paschim Bardhaman
+    domain: paschimbardhaman.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_murshidabad
+    name: Murshidabad
+    domain: murshidabad.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_nadia
+    name: Nadia
+    domain: nadia.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_bankura
+    name: Bankura
+    domain: bankura.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_birbhum
+    name: Birbhum
+    domain: birbhum.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_maldah
+    name: Maldah
+    domain: malda.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_jalpaiguri
+    name: Jalpaiguri
+    domain: jalpaiguri.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_darjeeling
+    name: Darjeeling
+    domain: darjeeling.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_alipurduar
+    name: Alipurduar
+    domain: alipurduar.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_coochbehar
+    name: Cooch Behar
+    domain: coochbehar.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_uttardinajpur
+    name: Uttar Dinajpur
+    domain: uttardinajpur.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_ddinajpur
+    name: Dakshin Dinajpur
+    domain: ddinajpur.nic.in
+    is_nic_legacy: true
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_purulia
+    name: Purulia
+    domain: purulia.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_jhargram
+    name: Jhargram
+    domain: jhargram.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_paschimmedinipur
+    name: Paschim Medinipur
+    domain: paschimmedinipur.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_purbamedinipur
+    name: Purba Medinipur
+    domain: purbamedinipur.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
+
+  - id: dist_kalimpong
+    name: Kalimpong
+    domain: kalimpong.gov.in
+    is_nic_legacy: false
+    blocks: []
+    sdos: []
+    selector_override: null
