@@ -143,8 +143,8 @@ function render() {
       G.append('rect')
         .attr('x',d.x0).attr('y',d.y0)
         .attr('width',gw).attr('height',gh)
-        .attr('fill','#F0EDE6').attr('stroke','#DDD8CE')
-        .attr('stroke-width',.5).attr('rx',4);
+        .attr('fill','#F6E5D9').attr('stroke','#E8D5C6')
+        .attr('stroke-width',.5).attr('rx',8);
       if (gw > 44) {
         const workers = d.leaves().reduce((s,n)=>s+(n.data.employment||0),0);
         const lbl = d.data.name.toUpperCase();
@@ -152,8 +152,8 @@ function render() {
         const full = gw > 110 ? `${lbl} · ${cnt}` : lbl;
         const max = Math.floor(gw / 6.8);
         G.append('text').attr('class','grp-lbl')
-          .attr('x',d.x0+5).attr('y',d.y0+10)
-          .attr('fill','#8A7A65')
+          .attr('x',d.x0+6).attr('y',d.y0+10)
+          .attr('fill','#9A7B60')
           .text(full.length>max ? full.slice(0,max-1)+'…' : full);
       }
     });
@@ -170,8 +170,8 @@ function render() {
     .attr('width',  d => Math.max(0, d.x1-d.x0-1))
     .attr('height', d => Math.max(0, d.y1-d.y0-1))
     .attr('fill', colorFor)
-    .attr('rx', 2)
-    .attr('stroke','rgba(255,255,255,.55)')
+    .attr('rx', 5)
+    .attr('stroke','rgba(255,248,244,.6)')
     .attr('stroke-width',.5);
 
   // Labels
@@ -279,12 +279,12 @@ function drawRadar(svgId, d) {
   [2,4,6,8,10].forEach(v => {
     const pts = SCORES.map((_,i)=>`${px(i,v)},${py(i,v)}`).join(' ');
     svg.append('polygon').attr('points',pts)
-      .attr('fill', v===10?'rgba(240,237,230,.7)':'none')
-      .attr('stroke','#D8D0C4').attr('stroke-width', v===10?1:.5);
+      .attr('fill', v===10?'rgba(246,229,217,.7)':'none')
+      .attr('stroke','#E0CDBD').attr('stroke-width', v===10?1:.5);
   });
   SCORES.forEach((_,i)=>svg.append('line')
     .attr('x1',cx).attr('y1',cy).attr('x2',px(i,10)).attr('y2',py(i,10))
-    .attr('stroke','#D0C8BC').attr('stroke-width',.8));
+    .attr('stroke','#DCC8B8').attr('stroke-width',.8));
 
   const pts = SCORES.map((s,i)=>`${px(i,d[s.key]||0)},${py(i,d[s.key]||0)}`).join(' ');
   svg.append('polygon').attr('points',pts)
